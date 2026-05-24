@@ -1,80 +1,169 @@
-%PDF-1.4
-%“Œ‹ž ReportLab Generated PDF document http://www.reportlab.com
-1 0 obj
-<<
-/F1 2 0 R /F2 3 0 R /F3 4 0 R
->>
-endobj
-2 0 obj
-<<
-/BaseFont /Helvetica /Encoding /WinAnsiEncoding /Name /F1 /Subtype /Type1 /Type /Font
->>
-endobj
-3 0 obj
-<<
-/BaseFont /Courier /Encoding /WinAnsiEncoding /Name /F2 /Subtype /Type1 /Type /Font
->>
-endobj
-4 0 obj
-<<
-/BaseFont /Symbol /Name /F3 /Subtype /Type1 /Type /Font
->>
-endobj
-5 0 obj
-<<
-/Contents 9 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 8 0 R /Resources <<
-/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
->> /Rotate 0 /Trans <<
+# Fatigue Crack Growth Analysis using Paris Law and FEM
 
->> 
-  /Type /Page
->>
-endobj
-6 0 obj
-<<
-/PageMode /UseNone /Pages 8 0 R /Type /Catalog
->>
-endobj
-7 0 obj
-<<
-/Author (\(anonymous\)) /CreationDate (D:20260524174552+00'00') /Creator (\(unspecified\)) /Keywords () /ModDate (D:20260524174552+00'00') /Producer (ReportLab PDF Library - www.reportlab.com) 
-  /Subject (\(unspecified\)) /Title (\(anonymous\)) /Trapped /False
->>
-endobj
-8 0 obj
-<<
-/Count 1 /Kids [ 5 0 R ] /Type /Pages
->>
-endobj
-9 0 obj
-<<
-/Filter [ /ASCII85Decode /FlateDecode ] /Length 795
->>
-stream
-GatU1gMY_1&:O:SN.`ZH<?0m'1f>FD'F5&E1pW>^?FK/#DrP'#]5&hnqMrfH`XPP8$3A`GfeYEsArhB0ki5aZ>QT;0iF:l#+$dIA5B8!)V_F(#T8pZVp'2-4T%b33)UJfRh-Atqf909padd)-GSO&Y*9'"!$@<>=+'i?@`#ldfU`[+!P.f\'&[PqH+C&^%+(;8BND8A(Z#"3/J\h]#!og*?.GFi$$&jVF%`Akh^PDC7DRJEW)YI:lk-3^&;`aEDo*=?Brm@CE"rJocd<HCC[>W$7dIJSL3'gDc.g.37Z9emu89i:E74;,e)YfV2JqHL'7#$fb/>52^PI0<`_:Tsb!mfs=U!R$ce*FkA-p_sm$milF);6oC@*tk2(7cAH;Sidd10@FD[a59mH-2B0VM9G`LcTQ-1D<Ca1fdG67';uaNA6c5osVk]0+q/ndCrt00#@9EOKu<AK4:*Lg:f#FKB>(kc6'#^6O6m>:A6,8Z_0p6l=[%r2C/oecOeWgL\,1(\0h-9iTedJ^^HlS*1e/6_N9$=+cPTc(:/>"(knl/VtS;nE?kV3%E$oigW;<)L*"S4XFF)!_P$WYgM&so%b8Um,0-kTf@FKCf$n0?)mNHP1M9To^PK;akNj;?3Cb8m7FL,(X&S\[);h,:12C2*p@[NT[qFWWTHBb>?JkFNs6<P9&1r(7D)\4Zr5Q2n&iAa"<54H3B8`Jp*d+VB*AgKY-Y,Mb-]cZr5[_hlOjN2EA3d`=N]^C>Xm*t3@$?nR`L`Vh<pjH-:4XelEHF'a'mt5@q#aD%W+c~>endstream
-endobj
-xref
-0 10
-0000000000 65535 f 
-0000000073 00000 n 
-0000000124 00000 n 
-0000000231 00000 n 
-0000000336 00000 n 
-0000000413 00000 n 
-0000000616 00000 n 
-0000000684 00000 n 
-0000000967 00000 n 
-0000001026 00000 n 
-trailer
-<<
-/ID 
-[<1f4f639d398259a6e9419f1f73a9faf0><1f4f639d398259a6e9419f1f73a9faf0>]
-% ReportLab generated PDF document -- digest (http://www.reportlab.com)
+## ?? Overview
 
-/Info 7 0 R
-/Root 6 0 R
-/Size 10
->>
-startxref
-1911
-%%EOF
+This project presents a fatigue crack growth analysis of a center-cracked aluminum plate subjected to cyclic tensile loading.
+
+The study integrates:
+
+- Finite Element Method (FEM) for stress field validation
+- Analytical fracture mechanics for stress intensity factor calculation
+- Paris Law for fatigue crack propagation and life estimation
+
+The objective is to demonstrate the combined use of numerical simulation and analytical modeling in structural engineering applications.
+
+---
+
+## ?? Problem Description
+
+A rectangular plate with a central crack is analyzed under cyclic loading conditions.
+
+### Geometry
+
+- Width (W): 100 mm  
+- Height (H): 200 mm  
+- Thickness (t): 2 mm  
+- Initial crack length: 2a = 4 mm (a = 2 mm)
+
+### Loading
+
+- Maximum stress: 100 MPa  
+- Minimum stress: 10 MPa  
+- Load ratio: R = 0.1  
+
+---
+
+## ?? Material Properties
+
+Material: Aluminum 2024-T3
+
+- Young’s Modulus: 73 GPa  
+- Poisson’s Ratio: 0.33  
+- Fracture Toughness (KIC): 30 MPavm  
+
+### Paris Law Parameters
+
+- C = 3 × 10?¹¹  
+- m = 3  
+
+---
+
+## ?? Methodology
+
+### 1. Finite Element Analysis (FEM)
+
+The FEM model was developed in HyperWorks to:
+
+- Validate stress distribution  
+- Identify stress concentration near the crack tip  
+- Confirm correct load application  
+
+#### Key Results
+
+- Uniform stress away from crack (~100 MPa)  
+- Stress concentration at crack tip (~156 MPa)  
+- Load ratio consistency:  
+  - smax / smin ˜ 10 ? R ˜ 0.1  
+
+---
+
+### 2. Stress Intensity Factor (Analytical)
+
+The stress intensity factor range was calculated using:
+
+?K = Y · ?s · v(pa)
+
+Where:
+
+- Y = vsec(pa/W)  
+- ?s = smax - smin  
+
+For the initial crack:
+
+- ?K ˜ 7.14 MPavm  
+
+---
+
+### 3. Fatigue Crack Growth (Paris Law)
+
+Crack growth is governed by:
+
+da/dN = C (?K)^m
+
+The crack growth was numerically integrated from:
+
+- Initial crack size: a0 = 2 mm  
+- Until failure condition: Kmax = KIC  
+
+---
+
+## ?? Results
+
+- Initial ?K ˜ 7.14 MPavm  
+- Critical crack size:  
+  - ac ˜ 22 mm  
+- Estimated fatigue life:  
+  - N ˜ 244,000 cycles  
+
+### Observations
+
+- Slow crack growth in early stages  
+- Accelerated propagation near failure  
+- Nonlinear crack growth behavior  
+
+---
+
+## ?? Outputs
+
+The Python model generates:
+
+- Crack growth curve (a vs N)  
+- Paris Law curve (da/dN vs ?K)  
+- Stress intensity factor evolution  
+- Fatigue life estimation  
+
+---
+
+## ?? FEM vs Analytical Approach
+
+| Aspect | FEM | Analytical |
+|------|------|-----------|
+| Stress distribution | ? | ? |
+| Stress concentration | ? | ? |
+| Stress intensity factor (?K) | ? | ? |
+| Crack growth prediction | ? | ? |
+
+### Key Insight
+
+FEM validates the physical behavior of the structure, while analytical fracture mechanics enables fatigue life prediction.
+
+---
+
+
+---
+
+## ?? How to Run
+
+Install dependencies:
+
+
+bash
+pip install numpy matplotlib
+
+Run the script:
+
+python paris_law_crack_growth.py
+
+?? Engineering Insights
+Crack propagation is governed by stress intensity factor, not nominal stress
+FEM confirms stress concentration but does not directly predict crack growth without fracture modeling
+Paris Law provides a practical and widely used fatigue life estimation method
+Combining FEM and analytical methods leads to robust engineering analysis
+
+?? References
+Anderson, T. L. – Fracture Mechanics: Fundamentals and Applications
+Dowling, N. E. – Mechanical Behavior of Materials
+ASTM E647 – Fatigue Crack Growth Rate Testing
+?? Author
+
+This project was developed as part of a structural engineering portfolio, combining aerospace engineering concepts with computational analysis.
