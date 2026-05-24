@@ -1,0 +1,317 @@
+ ************************************************************************
+ **                                                                    **
+ **                                                                    **
+ **                    Altair OptiStruct(TM) 2022.3                    **
+ **                                                                    **
+ **             Advanced Engineering Analysis, Design and              **
+ **        Optimization Software from Altair Engineering, Inc.         **
+ **                                                                    **
+ **   OptiStruct includes an enhanced proprietary version of NASTRAN   **
+ **                                                                    **
+ **                                                                    **
+ **                Windows 10  (Build 9200)  GUILHERME                 **
+ **          4 CPU:  Intel(R) Core(TM) i7-5500U CPU @ 2.40GHz          **
+ **                    9306 MB RAM,  17318 MB swap                     **
+ **                                                                    **
+ ** Build: 1161285uwn33223_Ce64RB68UH14M:214991-000  46004004000000004 **
+ ************************************************************************
+ **  COPYRIGHT (C) 1996-2023                 Altair Engineering, Inc.  **
+ ** All Rights Reserved.  Copyright notice does not imply publication. **
+ **         Contains trade secrets of Altair Engineering, Inc.         **
+ ** Decompilation or disassembly of this software strictly prohibited. **
+ ************************************************************************
+ 
+  
+ *** OptiStruct defaults set from:
+   install config file: C:/Program Files/Altair/2022.3/hwsolvers/optistruct.cfg.
+  
+  
+ NOTE # 9199
+ MSGLMT=STRICT is active, all messages will be printed unless there is
+ a subsequent MSGLMT definition to limit error or warning messages.
+ You can also suppress some less important warning messages by use of
+  MSGLMT=BRIEF or UNREF (in config file or in the input data).
+  
+  
+ 
+
+************************************************************************
+
+OPTIMIZATION FILE AND PARAMETER INFORMATION :
+---------------------------------------------
+
+  FEM model file               : 
+     C:/Users/guilh/Documents/06-Elementos_Finitos/09-trinca/Crack.fem
+  Output files prefix          : 
+     C:/Users/guilh/Documents/06-Elementos_Finitos/09-trinca/Crack
+  Model read from files:
+ (*1)	    C:/Users/guilh/Documents/06-Elementos_Finitos/09-trinca/Crack.fem
+
+************************************************************************
+
+ 
+
+************************************************************************
+
+FINITE ELEMENT MODEL DATA INFORMATION :
+---------------------------------------
+
+  Total # of Grids (Structural)        :     16640
+  Total # of Elements                  :      5520
+  Total # of Degrees of Freedom        :     99318
+  (Structural)
+  Total # of Non-zero Stiffness Terms  :   4637697
+
+ 
+  Element Type Information
+  ------------------------
+
+   CQUAD8   Elements   :     5346     
+   CTRIA6   Elements   :      174     
+
+  Load and Boundary Information
+  -----------------------------
+
+   LOAD and TEMP Sets:         2
+   SPC   Sets        :         1
+
+  Material and Property Information
+  ---------------------------------
+
+   PSHELL Cards      :         1
+   MAT1   Cards      :         1
+
+************************************************************************
+
+ 
+
+************************************************************************
+
+OPTIMIZATION PROBLEM PARAMETERS :
+---------------------------------
+
+ NO DESIGN MATERIAL OR DESIGN VARIABLES FOUND  : ANALYSIS ONLY
+
+   ------------------------
+   Static Subcase Summary :
+   ------------------------
+
+   ----------   --------  -------  --------------------- 
+   Subcase ID    SPC ID   LOAD ID  Preloading Subcase ID
+   ----------   --------  -------  --------------------- 
+        1            1          2
+        2            1          3
+   ----------   --------  -------  --------------------- 
+
+   Run Type                        :   Analysis Only (No design elements)
+   Run at location                 : C:/Users/guilh/Documents/06-Elementos_Finitos/09-trinca/
+   Scratch file directory          : C:/Users/guilh/Documents/06-Elementos_Finitos/09-trinca/
+                                     Free space:    82.729 GB
+   Number of CPU processors        :          1
+
+
+************************************************************************
+
+ 
+
+************************************************************************
+
+MEMORY ESTIMATION INFORMATION :
+-------------------------------
+
+ Solver Type is:  Sparse-Matrix Solver
+                  Direct Method
+ 
+ Static Memory (RAM) Allocated in Preprocessor           :     800 MB
+ MUMPS Solver will Run In-Core with Estimated Memory     :     524 MB
+ Estimated Total Memory (RAM)                            :    1324 MB
+ 
+ Estimated Memory (RAM) for Out-of-Core Solution         :     333 MB
+ Estimated Memory (RAM) for In-Core Solution             :     625 MB
+ (Note: The Minimum Memory Requirement is limited by Assembly Module.)       
+ 
+DISK SPACE ESTIMATION INFORMATION :
+-----------------------------------
+
+ Estimated Disk Space for Output Data Files              :      14 MB
+ Estimated Scratch Disk Space for In-Core Solution       :      83 MB
+ Estimated Scratch Disk Space for Out-of-Core Solution   :     334 MB
+
+************************************************************************
+
+
+BEGINNING ANALYSIS SOLUTION ....
+
+
+************************************************************************
+
+ANALYSIS RESULTS :
+------------------
+
+  
+ITERATION   0
+  
+ List of Auto-SPC d.o.f.s for loadcase   1
+ Total number of Auto-SPC d.o.f.s = 16553
+  
+ 		------------------------------
+ 		  Grid No.         Component
+ 		------------------------------
+                          7                 6
+                          8                 6
+                          9                 6
+                         10                 6
+                         11                 6
+                         12                 6
+                         13                 6
+                         14                 6
+                         15                 6
+                         16                 6
+                         17                 6
+                         18                 6
+                         19                 6
+                         20                 6
+                         21                 6
+                         22                 6
+                         23                 6
+                         24                 6
+                         25                 6
+                         26                 6
+                         27                 6
+                         28                 6
+                         29                 6
+                         30                 6
+                         31                 6
+                         32                 6
+                         33                 6
+                         34                 6
+                         35                 6
+                         36                 6
+                         37                 6
+                         38                 6
+                         39                 6
+                         40                 6
+                         41                 6
+                         42                 6
+                         43                 6
+                         44                 6
+                         45                 6
+                         46                 6
+                         47                 6
+                         48                 6
+                         49                 6
+                         50                 6
+                         51                 6
+                         52                 6
+                         53                 6
+                         54                 6
+                         55                 6
+                         56                 6
+                         57                 6
+                         58                 6
+                         59                 6
+                         60                 6
+                         61                 6
+                         62                 6
+                         63                 6
+                         64                 6
+                         65                 6
+                         66                 6
+                         67                 6
+                         68                 6
+                         69                 6
+                         70                 6
+                         71                 6
+                         72                 6
+                         73                 6
+                         74                 6
+                         75                 6
+                         76                 6
+                         77                 6
+                         78                 6
+                         79                 6
+                         80                 6
+                         81                 6
+                         82                 6
+                         83                 6
+                         84                 6
+                         85                 6
+                         86                 6
+                         87                 6
+                         88                 6
+                         89                 6
+                         90                 6
+                         91                 6
+                         92                 6
+                         93                 6
+                         94                 6
+                         95                 6
+                         96                 6
+                         97                 6
+                         98                 6
+                         99                 6
+                        100                 6
+                        101                 6
+                        102                 6
+                        103                 6
+                        104                 6
+                        105                 6
+                        106                 6
+ 		------------------------------
+  
+	Because of PARAM, PRGPST, 100, Auto-SPC printing is limited to 100 dofs.
+  
+  
+ (Scratch disk space usage for starting iteration = 83 MB)
+(Running in-core solution)
+
+Volume                              =  4.00000E+04   Mass     =  0.00000E+00
+-----------------------------------
+Subcase    Compliance       Epsilon
+-----------------------------------
+      1  2.725948E+02  6.297520E-14
+      2  2.725948E+00 -1.150158E-13
+-----------------------------------
+ 
+
+Note : Epsilon = Residual Strain Energy Ratio.
+
+
+************************************************************************
+  
+ ANALYSIS COMPLETED.
+  
+
+************************************************************************
+
+RESOURCE USAGE INFORMATION
+--------------------------
+
+ MAXIMUM MEMORY USED                                      1324 MB
+   INCLUDING MEMORY FOR MUMPS                              524 MB
+   IN ADDITION    127 MB MEMORY WAS ALLOCATED FOR TEMPORARY USE
+ MAXIMUM DISK SPACE USED                                   185 MB
+   INCLUDING DISK SPACE FOR MUMPS                            0 MB
+
+************************************************************************
+
+
+************************************************************************
+
+COMPUTE TIME INFORMATION
+------------------------
+
+ EXECUTION STARTED                         Sun May 24 14:13:52 2026    
+ EXECUTION COMPLETED                       Sun May 24 14:13:59 2026    
+ ELAPSED TIME                                         00:00:07
+ CPU TIME                                             00:00:04
+
+************************************************************************
+
+  
+                        ***** END OF REPORT *****
+  
+ For OptiStruct Community Forum, go to the URL:
+ http://www.altair.com/optistruct-community
+ For Altair Community Knowledge Base, go to the URL:
+ http://www.altair.com/knowledge
